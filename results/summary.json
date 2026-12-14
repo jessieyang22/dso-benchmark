@@ -1,0 +1,69 @@
+{
+  "companies_cy2025": 2289,
+  "overall": {
+    "group": "All in-scope companies",
+    "companies": 2289,
+    "dso_p25": 28.2,
+    "dso_median": 48.4,
+    "dso_p75": 69.8,
+    "dso_revenue_weighted": 44.0,
+    "revenue_bn": 14222.1,
+    "receivables_bn": 1716.4,
+    "cash_freed_by_12_days_bn": 467.6,
+    "12_days_as_pct_of_median_dso": 24.8
+  },
+  "yoy_cy2024_to_cy2025": {
+    "companies": 2170,
+    "median_change_days": 0.5,
+    "p25": -4.2,
+    "p75": 5.0,
+    "share_moved_12plus_either_way": 23.5,
+    "share_fell_12plus": 12.1,
+    "share_rose_12plus": 11.3,
+    "industry_adjusted_companies": 1281,
+    "industry_adjusted_share_fell_12plus": 14.5,
+    "share_fell_by_20pct_or_more": 14.9
+  },
+  "quarterly": {
+    "companies_with_noise_estimate": 2142,
+    "residual_sd_days_p25": 2.7,
+    "residual_sd_days_median": 5.1,
+    "residual_sd_days_p75": 10.0,
+    "same_quarter_yoy_pairs": 17203,
+    "same_quarter_yoy_share_moved_12plus": 19.3,
+    "min_detectable": [
+      [
+        1,
+        14.3,
+        42.8
+      ],
+      [
+        2,
+        10.1,
+        57.7
+      ],
+      [
+        4,
+        7.1,
+        70.4
+      ],
+      [
+        6,
+        5.8,
+        76.7
+      ],
+      [
+        8,
+        5.0,
+        79.7
+      ]
+    ]
+  },
+  "placebo_go_live_2025Q1": {
+    "companies_tested": 1808,
+    "naive_rule_fell_12plus_pct": 6.7,
+    "controlled_test_real_drop_pct": 4.9,
+    "controlled_test_real_rise_pct": 9.7,
+    "controlled_test_inside_noise_pct": 85.5
+  }
+}

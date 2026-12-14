@@ -1,0 +1,5 @@
+group,companies,dso_p25,dso_median,dso_p75,dso_revenue_weighted,revenue_bn,receivables_bn,cash_freed_by_12_days_bn,12_days_as_pct_of_median_dso
+a. $10M-$100M,492,28.2,48.9,79.2,61.0,20.9,3.5,0.7,24.6
+b. $100M-$1B,745,27.5,50.5,74.2,55.1,330.3,49.9,10.9,23.8
+c. $1B-$10B,803,30.0,47.8,66.4,50.6,2767.9,383.6,91.0,25.1
+d. $10B+,249,25.5,43.2,60.2,42.1,11103.0,1279.5,365.0,27.8

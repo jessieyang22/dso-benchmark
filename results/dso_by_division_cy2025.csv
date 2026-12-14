@@ -1,0 +1,10 @@
+group,companies,dso_p25,dso_median,dso_p75,dso_revenue_weighted,revenue_bn,receivables_bn,cash_freed_by_12_days_bn,12_days_as_pct_of_median_dso
+All in-scope companies,2289,28.2,48.4,69.8,44.0,14222.1,1716.4,467.6,24.8
+"Agriculture, forestry, fishing",22,16.4,24.0,47.4,60.5,42.2,7.0,1.4,49.9
+Construction,25,47.0,56.8,75.2,73.9,91.3,18.5,3.0,21.1
+Manufacturing,1080,35.5,53.2,72.6,47.1,6283.3,811.5,206.6,22.6
+Mining and oil and gas,93,33.5,43.4,54.7,38.6,310.5,32.9,10.2,27.6
+Retail trade,127,3.7,7.8,17.7,24.5,2234.2,150.1,73.5,154.1
+Services,628,27.9,51.2,77.6,55.7,2647.7,404.3,87.0,23.4
+"Transportation, communications, utilities",243,23.7,39.8,57.5,38.6,1707.1,180.3,56.1,30.1
+Wholesale trade,71,25.9,41.7,62.1,45.1,905.9,111.8,29.8,28.8

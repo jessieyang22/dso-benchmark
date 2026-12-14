@@ -1,0 +1,31 @@
+group,companies,dso_p25,dso_median,dso_p75,dso_revenue_weighted,revenue_bn,receivables_bn,cash_freed_by_12_days_bn,12_days_as_pct_of_median_dso
+3826 Laboratory Analytical Instruments,17,59.9,70.5,79.9,72.6,35.3,7.0,1.2,17.0
+2834 Pharmaceutical Preparations,129,47.5,67.6,95.3,75.0,578.6,119.0,19.0,17.8
+3845 Electromedical & Electrotherapeutic Apparatus,22,51.3,65.9,75.1,63.5,44.4,7.7,1.5,18.2
+"3577 Computer Peripheral Equipment, NEC",15,52.8,64.9,87.3,72.7,30.3,6.0,1.0,18.5
+"3690 Miscellaneous Electrical Machinery, Equipment & Supplies",25,46.2,64.8,83.1,57.3,17.8,2.8,0.6,18.5
+7371 Services-Computer Programming Services,17,32.1,64.8,88.6,70.9,28.5,5.5,0.9,18.5
+7373 Services-Computer Integrated Systems Design,29,45.9,64.5,84.1,50.1,76.4,10.5,2.5,18.6
+7372 Services-Prepackaged Software,165,34.2,63.8,85.9,68.5,658.7,123.5,21.7,18.8
+"2836 Biological Products, (No Diagnostic Substances)",41,22.4,60.9,95.1,75.2,91.4,18.8,3.0,19.7
+7363 Services-Help Supply Services,16,49.7,54.8,73.5,78.7,42.8,9.2,1.4,21.9
+3674 Semiconductors & Related Devices,74,36.8,54.1,74.3,58.5,567.2,90.9,18.6,22.2
+3841 Surgical & Medical Instruments & Apparatus,80,46.8,53.4,69.7,55.5,162.6,24.7,5.3,22.5
+4931 Electric & Other Services Combined,16,40.6,53.1,58.5,47.3,120.5,15.6,4.0,22.6
+7374 Services-Computer Processing & Data Preparation,50,23.1,52.8,83.6,57.3,73.7,11.6,2.4,22.7
+"1389 Oil & Gas Field Services, NEC",15,47.8,52.0,76.1,54.3,18.4,2.7,0.6,23.1
+8742 Services-Management Consulting Services,16,33.7,51.4,73.5,70.5,29.1,5.6,1.0,23.3
+"7389 Services-Business Services, NEC",68,29.6,51.3,72.5,45.8,398.4,50.0,13.1,23.4
+8071 Services-Medical Laboratories,18,42.1,48.4,58.4,48.7,36.7,4.9,1.2,24.8
+3714 Motor Vehicle Parts & Accessories,24,37.6,48.3,66.0,55.3,133.9,20.3,4.4,24.9
+"7370 Services-Computer Programming, Data Processing, Etc.",48,34.6,46.3,83.5,49.5,696.8,94.6,22.9,25.9
+4911 Electric Services,32,31.1,46.0,56.2,49.9,246.9,33.8,8.1,26.1
+1311 Crude Petroleum & Natural Gas,50,33.5,41.8,54.9,42.7,171.2,20.0,5.6,28.7
+8200 Services-Educational Services,22,23.0,31.3,63.4,46.6,17.4,2.2,0.6,38.3
+0100 Agricultural Production-Crops,15,16.1,22.8,32.2,64.0,33.9,5.9,1.1,52.7
+2833 Medicinal Chemicals & Botanical Products,16,12.0,20.9,41.0,23.3,5.8,0.4,0.2,57.3
+7990 Services-Miscellaneous Amusement & Recreation,15,6.9,19.7,58.9,22.8,19.2,1.2,0.6,60.9
+7011 Hotels & Motels,16,10.1,18.0,33.7,24.2,81.9,5.4,2.7,66.8
+4412 Deep Sea Foreign Transportation of  Freight,27,6.7,16.3,29.8,21.1,10.7,0.6,0.4,73.5
+5961 Retail-Catalog & Mail-Order Houses,20,3.0,6.5,28.0,35.5,843.3,82.1,27.7,185.9
+5812 Retail-Eating  Places,19,3.3,5.9,14.9,6.3,48.8,0.8,1.6,204.7

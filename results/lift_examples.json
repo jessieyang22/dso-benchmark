@@ -1,0 +1,36 @@
+{
+  "cik": 1800,
+  "name": "ABBOTT LABORATORIES",
+  "sic": "2834",
+  "quarters_compared": [
+    "2025Q1 vs 2024Q1",
+    "2025Q2 vs 2024Q2",
+    "2025Q3 vs 2024Q3"
+  ],
+  "dso_change_days": 4.6,
+  "peer_median_change_days": 0.9,
+  "peer_count": 171,
+  "net_change_days": 3.8,
+  "noise_band_95_days": 6.3,
+  "noise_dof": 3,
+  "verdict": "inside noise",
+  "min_detectable_with_k_quarters": 3.4
+}
+{
+  "cik": 796343,
+  "name": "ADOBE INC.",
+  "sic": "7372",
+  "quarters_compared": [
+    "2025Q1 vs 2024Q1",
+    "2025Q2 vs 2024Q2",
+    "2025Q3 vs 2024Q3"
+  ],
+  "dso_change_days": -1.3,
+  "peer_median_change_days": -0.1,
+  "peer_count": 180,
+  "net_change_days": -1.2,
+  "noise_band_95_days": 6.3,
+  "noise_dof": 3,
+  "verdict": "inside noise",
+  "min_detectable_with_k_quarters": 3.4
+}
